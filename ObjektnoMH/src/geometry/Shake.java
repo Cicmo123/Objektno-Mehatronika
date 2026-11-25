@@ -1,6 +1,6 @@
 package geometry;
 
-public abstract class Shake {
+public abstract class Shake implements Moveable, Comparable<Shake>{
 	
 	protected boolean selected;
 	
@@ -11,6 +11,8 @@ public abstract class Shake {
 	public Shake(boolean selected) {
 		this.selected= selected;
 	}
+	
+	public abstract boolean contains(int x, int y);
 
 	public boolean isSelected() {
 		return selected;

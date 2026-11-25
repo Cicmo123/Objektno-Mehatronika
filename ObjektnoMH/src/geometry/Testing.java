@@ -78,17 +78,30 @@ public class Testing {
 //		System.out.println(c1.contains(click));
 		
 		
-		Donut d1 = new Donut(new Point(50,50), 100, 30);
-		System.out.println("Centar kruga je: " + d1.getCenter());
-		System.out.println("Poluprecnik veloikog kruga je: " + d1.getRadius());
-		System.out.println("Povrsina donuta je: " + d1.area());
-		System.out.println(d1);
+		//Donut d1 = new Donut(new Point(50,50), 100, 30);
+		//System.out.println("Centar kruga je: " + d1.getCenter());
+		//System.out.println("Poluprecnik veloikog kruga je: " + d1.getRadius());
+		//System.out.println("Povrsina donuta je: " + d1.area());
+		//System.out.println(d1);
 		
-		System.out.println(d1 instanceof Donut);
-		System.out.println(d1 instanceof Circle);
-		System.out.println(d1 instanceof Object);
+		//System.out.println(d1 instanceof Donut);
+		//System.out.println(d1 instanceof Circle);
+		//System.out.println(d1 instanceof Object);
 		
-		System.out.println(c1 instanceof Donut);
+		//System.out.println(c1 instanceof Donut);
+		
+		l1.setEndPoint (new Point(50,50));
+	//	System.out.println(l1);
+		l1.moveBy(-50, -30);
+	//	System.out.println(l1);
+		
+		System.out.println(p1);
+		System.out.println(p2);
+		System.out.println(p1.compareTo(p2));
+		
+
+		
+	
 	}
 
 }

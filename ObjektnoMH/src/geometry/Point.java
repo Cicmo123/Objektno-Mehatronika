@@ -1,10 +1,9 @@
 package geometry;
 
-public class Point {
+public class Point extends Shake {
 
 	private int x;
 	private int y;
-	private boolean selected;
 	
 //	Implicitno, podrazumevani konstruktor
 //	Ukoliko ne postoje drugi konstruktori, ne mora ekplicitno da se navodi
@@ -36,6 +35,23 @@ public class Point {
 		return Math.sqrt(dx*dx + dy*dy);
 	}
 	
+	@Override
+	public void moveTo(int x, int y) {
+		this.x = x;
+		this.y = y;
+		
+	}
+
+	@Override
+	public void moveBy(int byX, int byY) {
+		x += byX;
+		y += byY;
+		
+	}
+	
+	
+	
+	@Override
 	public boolean contains(int x, int y) {
 		return distance(new Point(x,y))<=2;
 		
@@ -52,6 +68,15 @@ public class Point {
 		return "(" + x + ", " + y + ")";
 	}
 	
+	@Override
+	public int compareTo(Shake o) {
+		if(o instanceof Point) {
+			Point temp = (Point) o;
+			return (int)(distance(new Point(0,0)) - temp.distance(new Point(0,0)));
+		}
+		return 0;
+	}
+
 	@Override
 	public boolean equals(Object o) {
 		if(o instanceof Point) {
@@ -70,9 +95,6 @@ public class Point {
 		return y;
 	}
 	
-	public boolean isSelected() {
-		return selected;
-	}
 	
 	public void setX(int x) {
 		this.x = x;
@@ -82,10 +104,10 @@ public class Point {
 		this.y = y;
 	}
 	
-	public void setSelected(boolean selected) {
-		this.selected = selected;
-	}
-	
+
+
+
+
 	
 	
 	
