@@ -1,5 +1,7 @@
 package geometry;
 
+import java.awt.Graphics;
+
 public class Rectangle extends Shake {
 
 	private Point upperLeft;
@@ -27,6 +29,12 @@ public class Rectangle extends Shake {
 	
 	public int circumference() {
 		return 2*height + 2*width;
+	}
+	
+	@Override
+	public void draw(Graphics g) {
+		g.drawRect(upperLeft.getX(), upperLeft.getY(), width, height);
+		
 	}
 	
 	@Override
@@ -102,6 +110,8 @@ public class Rectangle extends Shake {
 	public void setHeight(int height) {
 		this.height = height;
 	}
+
+
 
 	
 	

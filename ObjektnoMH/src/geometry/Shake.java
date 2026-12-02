@@ -1,5 +1,7 @@
 package geometry;
 
+import java.awt.Graphics;
+
 public abstract class Shake implements Moveable, Comparable<Shake>{
 	
 	protected boolean selected;
@@ -13,7 +15,9 @@ public abstract class Shake implements Moveable, Comparable<Shake>{
 	}
 	
 	public abstract boolean contains(int x, int y);
+	public abstract void draw(Graphics g);
 
+	
 	public boolean isSelected() {
 		return selected;
 	}

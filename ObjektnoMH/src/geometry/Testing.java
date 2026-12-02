@@ -101,6 +101,28 @@ public class Testing {
 		
 
 		
+	//	vezbe 8
+		
+		// prvi zadatak
+		
+/*		int[] brojevi = {4,5,6,7,8};
+		int i = brojevi.length-1;
+		for(; i >= 0; i--) {
+			System.out.println(brojevi[i]);
+			
+		}*/
+		// zadatak 2
+		
+		int[] niz = {1,2,3,4,5,6,7,8,9,10};
+		for(int i = 0; i< niz.length; i++) {
+			niz[i] *= 5;
+			System.out.println(niz[i]);
+			
+		}
+		
+		
+		
+		
 	
 	}
 

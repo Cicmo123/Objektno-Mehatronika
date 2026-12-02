@@ -1,5 +1,7 @@
 package geometry;
 
+import java.awt.Graphics;
+
 public class Line extends Shake {
 
 	private Point startPoint;
@@ -22,6 +24,12 @@ public class Line extends Shake {
 	
 	public double length() {
 		return startPoint.distance(endPoint);
+	}
+
+	@Override
+	public void draw(Graphics g) {
+		g.drawLine(startPoint.getX(), startPoint.getY(), endPoint.getX(), endPoint.getY());
+		
 	}
 	
 	@Override
@@ -89,6 +97,8 @@ public class Line extends Shake {
 	public void setEndPoint(Point endPoint) {
 		this.endPoint = endPoint;
 	}
+
+
 
 
 	

@@ -1,5 +1,7 @@
 package geometry;
 
+import java.awt.Graphics;
+
 public class Point extends Shake {
 
 	private int x;
@@ -36,6 +38,12 @@ public class Point extends Shake {
 	}
 	
 	@Override
+	public void draw(Graphics g) {
+		g.drawLine( x+3, y, x-3, y);
+		g.drawLine(x, y+3, x, y-3);
+	}
+	
+	@Override
 	public void moveTo(int x, int y) {
 		this.x = x;
 		this.y = y;
@@ -56,6 +64,8 @@ public class Point extends Shake {
 		return distance(new Point(x,y))<=2;
 		
 	}
+	
+
 	
 	
 	
@@ -103,6 +113,8 @@ public class Point extends Shake {
 	public void setY(int y) {
 		this.y = y;
 	}
+
+	
 	
 
 
