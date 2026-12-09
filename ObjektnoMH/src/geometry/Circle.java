@@ -92,7 +92,10 @@ public class Circle extends Shake {
 	public int getRadius() {
 		return radius;
 	}
-	public void setRadius(int radius) {
+	public void setRadius(int radius) throws Exception{
+		if(radius < 1){
+			throw new Exception("Radius ne moze biti manji od 1");
+		}
 		this.radius = radius;
 	}
 

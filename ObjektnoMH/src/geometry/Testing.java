@@ -113,13 +113,18 @@ public class Testing {
 		}*/
 		// zadatak 2
 		
-		int[] niz = {1,2,3,4,5,6,7,8,9,10};
-		for(int i = 0; i< niz.length; i++) {
-			niz[i] *= 5;
-			System.out.println(niz[i]);
+//		int[] niz = {1,2,3,4,5,6,7,8,9,10};
+	//	for(int i = 0; i< niz.length; i++) {
+		//	niz[i] *= 5;
+			//System.out.println(niz[i]);
 			
+//		}
+		try {
+		c1.setRadius(-10);
+		} catch (Exception e) {
+			System.out.println(e.getMessage());
 		}
-		
+		System.out.println("Program nastavlja normalno sa svojim radom");
 		
 		
 		
